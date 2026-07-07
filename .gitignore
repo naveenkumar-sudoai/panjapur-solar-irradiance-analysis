@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Raw data files (large JSON — processed CSVs are committed)
+data/*_raw.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+notebooks/.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
